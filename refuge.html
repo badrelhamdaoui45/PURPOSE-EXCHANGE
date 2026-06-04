@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Refuge - Purpose Exchange | Refuge d'Animaux & Oiseaux à Borgo</title>
+  <meta name="description" content="Découvrez le refuge de l'association Purpose Exchange à Borgo. Nous recueillons, soignons et hébergeons les oiseaux blessés et les équidés abandonnés.">
+  
+  <!-- SEO & Open Graph -->
+  <meta property="og:title" content="Le Refuge de Rasignani - Purpose Exchange">
+  <meta property="og:description" content="Soins, hébergement et protection des équidés et oiseaux abandonnés en Corse. Visitez notre sanctuaire.">
+  <meta property="og:image" content="assets/refuge.png">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="nav-logo-link">
+        <img src="assets/logo.png" alt="Logo Purpose Exchange" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-title">PURPOSE EXCHANGE</span>
+          <span class="logo-subtitle">Les Haras de Rasignani</span>
+        </div>
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Menu principal">
+        <a href="index.html" class="nav-link" id="nav-home">Accueil</a>
+        <a href="refuge.html" class="nav-link active" id="nav-refuge">Le Refuge</a>
+        <a href="activites-equestres.html" class="nav-link" id="nav-equestre">Écurie & Pension</a>
+        <a href="soutenir.html" class="nav-link" id="nav-soutenir">Nous Soutenir</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        <a href="soutenir.html" class="nav-cta" id="nav-cta-donate">Faire un Don</a>
+      </nav>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" aria-label="Ouvrir le menu" id="mobile-hamburger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-overlay" id="mobile-nav-overlay"></div>
+  <nav class="mobile-menu" id="mobile-nav-drawer" aria-label="Menu mobile">
+    <a href="index.html" id="mob-home">Accueil</a>
+    <a href="refuge.html" class="active" id="mob-refuge">Le Refuge</a>
+    <a href="activites-equestres.html" id="mob-equestre">Écurie & Pension</a>
+    <a href="soutenir.html" id="mob-soutenir">Nous Soutenir</a>
+    <a href="contact.html" id="mob-contact">Contact</a>
+    <a href="soutenir.html" class="btn btn-gold" id="mob-cta-donate" style="margin-top: 1rem; width: 100%; color: var(--color-primary-dark)">Faire un Don</a>
+  </nav>
+
+  <main>
+    <!-- REFUGE HERO BANNER -->
+    <section class="refuge-hero" style="background-image: url('assets/refuge.png');" aria-label="Bannière du refuge">
+      <div class="container">
+        <div class="refuge-hero-content">
+          <span class="hero-subtitle">Protéger & Guérir</span>
+          <h1>Notre Sanctuaire de la Vie Sauvage et Domestique</h1>
+          <p class="hero-desc" style="max-width: 650px; margin-left: auto; margin-right: auto;">
+            Un espace d'apaisement et de reconstruction pour les animaux en détresse, les oiseaux migrateurs blessés et les chevaux en fin de parcours.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE MISSION DETAIL -->
+    <section class="section container">
+      <div class="grid grid-2" style="align-items: center; gap: 4rem;">
+        <div class="fade-in-up">
+          <span class="badge">Notre Vocation</span>
+          <h2>Un Refuge Agréé pour les Animaux Abandonnés</h2>
+          <p>
+            L’accueil, les soins et l’hébergement des animaux et oiseaux abandonnés constituent l’un des piliers fondamentaux de notre association. Sur nos 15 hectares de pâturages et de maquis préservés à Borgo, nous accueillons des bêtes blessées, âgées ou issues de maltraitance.
+          </p>
+          <p>
+            Nous travaillons en étroite collaboration avec des cliniques vétérinaires spécialisées et les autorités locales pour assurer une prise en charge rapide, un protocole de convalescence strict et, lorsque cela est possible, une réhabilitation vers la liberté ou l'adoption responsable.
+          </p>
+          
+          <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem;">
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="background-color: var(--color-accent-gold); color: var(--color-primary-dark); padding: 0.5rem; border-radius: var(--radius-sm); font-weight: bold; flex-shrink: 0;">✓</div>
+              <p style="margin-bottom: 0;"><strong>Suivi Vétérinaire 24h/24 :</strong> Protocoles médicaux rigoureux pour chaque arrivant.</p>
+            </div>
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="background-color: var(--color-accent-gold); color: var(--color-primary-dark); padding: 0.5rem; border-radius: var(--radius-sm); font-weight: bold; flex-shrink: 0;">✓</div>
+              <p style="margin-bottom: 0;"><strong>Avifaune & Oiseaux :</strong> Volières de réhabilitation pour les oiseaux migrateurs de Corse.</p>
+            </div>
+            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+              <div style="background-color: var(--color-accent-gold); color: var(--color-primary-dark); padding: 0.5rem; border-radius: var(--radius-sm); font-weight: bold; flex-shrink: 0;">✓</div>
+              <p style="margin-bottom: 0;"><strong>Retraite Équine Dignifiée :</strong> Pension de repos permanente pour les chevaux âgés.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="fade-in-up">
+          <!-- Sourced image showing hands-on animal care or farm animals -->
+          <div class="card" style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+            <img src="https://primary.jwwb.nl/public/j/r/i/temp-prfplbukpiyvwelosakm/img_20251008_155903-standard.jpg" alt="Un bénévole prenant soin d'un poney dans la ferme du refuge" style="width: 100%; height: 450px; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED SUB-ACTIVITIES -->
+    <section class="section section-dark" aria-label="Spécificités du refuge">
+      <div class="container">
+        <div class="grid grid-2" style="gap: 4rem;">
+          
+          <div class="fade-in-up" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); padding: 2.5rem; border-radius: var(--radius-lg);">
+            <h3 style="color: var(--color-accent-gold); margin-bottom: 1.5rem;">1. Le Centre de Sauvegarde de l'Avifaune</h3>
+            <p style="color: rgba(255,255,255,0.85); line-height: 1.8;">
+              La Corse est un couloir migratoire majeur pour de nombreuses espèces d'oiseaux et de rapaces (tels que le Balbuzard pêcheur, le Milan royal ou les passereaux). Notre refuge dispose d'équipements de contention et de volières de réhabilitation adaptées. Les oiseaux blessés ou épuisés y reçoivent des soins spécifiques (réhydratation, immobilisation, nourrissage) avant d'être relâchés en milieu naturel.
+            </p>
+          </div>
+
+          <div class="fade-in-up" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); padding: 2.5rem; border-radius: var(--radius-lg);">
+            <h3 style="color: var(--color-accent-gold); margin-bottom: 1.5rem;">2. La Retraite active des Équidés</h3>
+            <p style="color: rgba(255,255,255,0.85); line-height: 1.8;">
+              Les chevaux de club ou de sport ayant achevé leur carrière professionnelle méritent une retraite paisible. Nous accueillons ces équidés en fin de vie pour leur éviter l'abattoir ou l'abandon. Intégrés au sein de nos troupeaux dans de grands espaces herbeux, ils bénéficient d'un suivi podologique régulier, de soins dentaires adaptés et d'une alimentation ajustée à leur âge.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTRAITS OF RESCUED ANIMALS -->
+    <section class="section container" aria-label="Portraits des pensionnaires">
+      <div class="text-center" style="margin-bottom: 3.5rem;">
+        <span class="badge">Nos Pensionnaires</span>
+        <h2 class="text-center" id="profiles-heading">Quelques Histoires de Sauvetage</h2>
+        <p style="max-width: 600px; margin: 0 auto; color: var(--color-text-muted);">
+          Chaque animal accueilli au refuge possède un passé unique et une personnalité attachante. Grâce à la générosité de nos parrains, ils se reconstruisent au quotidien.
+        </p>
+      </div>
+
+      <div class="animal-profile-grid">
+        
+        <!-- Animal 1 -->
+        <div class="animal-card fade-in-up">
+          <div class="animal-image">
+            <img src="http://dev.haras-olympe.fr/wp-content/uploads/2020/09/20180909_144817-scaled-1.jpg" alt="Rustica, jument de trait">
+            <span class="animal-tag">Sauvé</span>
+          </div>
+          <div class="animal-info">
+            <h3 class="animal-name">Rustica</h3>
+            <p class="animal-desc">
+              Récupérée dans un état de dénutrition sévère en 2022, Rustica est aujourd'hui une jument sereine, affectueuse et chef de file du grand troupeau.
+            </p>
+            <div class="animal-status">
+              <span>Âge : <strong>16 ans</strong></span>
+              <span>Statut : <strong>Parrainée ✓</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animal 2 -->
+        <div class="animal-card fade-in-up">
+          <div class="animal-image">
+            <img src="https://primary.jwwb.nl/public/j/r/i/temp-prfplbukpiyvwelosakm/img_20240117_083028-high-ob9jaw.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1&amp;width=800" alt="César, l'âne de Provence">
+            <span class="animal-tag">Sauvé</span>
+          </div>
+          <div class="animal-info">
+            <h3 class="animal-name">César</h3>
+            <p class="animal-desc">
+              Abandonné suite à la fermeture d'une ferme pédagogique, César est notre mascotte. Très joueur, il adore le foin produit localement sur notre domaine.
+            </p>
+            <div class="animal-status">
+              <span>Âge : <strong>9 ans</strong></span>
+              <span>Statut : <strong>À Parrainer</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animal 3 -->
+        <div class="animal-card fade-in-up">
+          <div class="animal-image">
+            <img src="https://primary.jwwb.nl/public/j/r/i/temp-prfplbukpiyvwelosakm/fb_img_1576427183705-high-46fvcy.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1&amp;width=800" alt="Bella et son poulain">
+            <span class="animal-tag">Née au Refuge</span>
+          </div>
+          <div class="animal-info">
+            <h3 class="animal-name">Bella</h3>
+            <p class="animal-desc">
+              Sa mère a été recueillie pleine au refuge en 2020. Bella est née au grand air et n'a connu que la bienveillance et la verdure de Rasignani.
+            </p>
+            <div class="animal-status">
+              <span>Âge : <strong>6 ans</strong></span>
+              <span>Statut : <strong>Parrainée ✓</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animal 4 -->
+        <div class="animal-card fade-in-up">
+          <div class="animal-image">
+            <!-- Mock bird rescue image -->
+            <img src="https://primary.jwwb.nl/public/j/r/i/temp-prfplbukpiyvwelosakm/img_20240705_094011-high-e9otef.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1%2Coffset-x44&amp;width=800" alt="Animaux de la ferme du refuge">
+            <span class="animal-tag">En Soins</span>
+          </div>
+          <div class="animal-info">
+            <h3 class="animal-name">Le Pôle Avicole</h3>
+            <p class="animal-desc">
+              Nous accueillons des chouettes effraies, buses et petits passereaux victimes de heurts. Ils transitent par notre pôle de soins avant leur envol final.
+            </p>
+            <div class="animal-status">
+              <span>Espèces : <strong>Multiples</strong></span>
+              <span>Statut : <strong>Soutien requis</strong></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INVITATION TO HELP -->
+    <section class="section section-dark text-center" aria-label="Soutenir le refuge">
+      <div class="container" style="max-width: 700px;">
+        <h2 class="text-center" style="color: var(--color-bg-white);">Participez à leur Sauvegarde</h2>
+        <p style="margin-bottom: 2.5rem; color: rgba(255,255,255,0.85); font-size: 1.1rem;">
+          Le refuge ne fonctionne que grâce aux dons des particuliers et aux parrainages de nos animaux. 100% de vos contributions servent directement à acheter leur nourriture et financer leurs soins médicaux.
+        </p>
+        <div class="hero-buttons" style="justify-content: center;">
+          <a href="soutenir.html" class="btn btn-gold" id="refuge-btn-donate">Parrainer ou Faire un Don</a>
+          <a href="contact.html" class="btn btn-outline-gold" id="refuge-btn-contact">Nous Contacter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- About -->
+      <div class="footer-col-about">
+        <h3 id="footer-about-title">PURPOSE EXCHANGE</h3>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">
+          Association Loi 1901 déclarée en Corse depuis 2012. Notre double vocation réunit l'excellence équestre et le refuge bienveillant pour animaux et oiseaux abandonnés ou blessés.
+        </p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/" class="social-icon" aria-label="Notre page Facebook" id="social-fb" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" class="social-icon" aria-label="Notre page Instagram" id="social-ig" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Links -->
+      <div class="footer-col-links">
+        <h3 id="footer-links-title">PLAN DU SITE</h3>
+        <ul class="footer-links" style="margin-top: 1rem;">
+          <li><a href="index.html" id="foot-link-home">Accueil</a></li>
+          <li><a href="refuge.html" id="foot-link-refuge">Le Refuge</a></li>
+          <li><a href="activites-equestres.html" id="foot-link-equestre">Écurie & Pension</a></li>
+          <li><a href="soutenir.html" id="foot-link-soutenir">Nous Soutenir</a></li>
+          <li><a href="contact.html" id="foot-link-contact">Contact & Accès</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col-contact">
+        <h3 id="footer-contact-title">NOUS CONTACTER</h3>
+        <ul class="footer-contact-info" style="margin-top: 1rem;">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Champ d'Aviation, Rasignani,<br>20290 Borgo, Corse, France</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>contact@purpose-exchange.org</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.149 15.149 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <span>+33 (0)4 95 30 12 34</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Purpose Exchange - Les Haras de Rasignani. Tous droits réservés.</p>
+      <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+        <a href="mentions-legales.html" id="foot-legal-mentions">Mentions Légales</a>
+        <span class="legal-meta">SIRET: 752 341 826 00010</span>
+        <span class="legal-meta">RNA: W2B2001993</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Interactions -->
+  <script src="script.js"></script>
+</body>
+</html>

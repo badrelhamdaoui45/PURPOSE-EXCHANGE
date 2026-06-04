@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Écurie & Pension - Purpose Exchange | Activités Équestres à Borgo</title>
+  <meta name="description" content="Découvrez les activités équestres de Purpose Exchange (Les Haras de Rasignani) en Corse : élevage de sport, pension de chevaux, hébergement de cavaliers.">
+  
+  <!-- SEO & Open Graph -->
+  <meta property="og:title" content="Écurie & Pension de Rasignani - Purpose Exchange">
+  <meta property="og:description" content="Élevage de sport, pension de chevaux, hébergement équestre et production de fourrage à Borgo, Haute-Corse.">
+  <meta property="og:image" content="assets/hero.png">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    /* Specific table styles for pricing */
+    .table-responsive {
+      overflow-x: auto;
+      margin-top: 2rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--color-bg-white);
+      text-align: left;
+    }
+    th, td {
+      padding: 1.2rem 1.5rem;
+      border-bottom: 1px solid rgba(7, 31, 21, 0.08);
+    }
+    th {
+      background-color: var(--color-primary-dark);
+      color: var(--color-bg-white);
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    tr:nth-child(even) {
+      background-color: rgba(13, 54, 37, 0.02);
+    }
+    .price-tag {
+      font-weight: 700;
+      color: var(--color-primary);
+      font-size: 1.15rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="nav-logo-link">
+        <img src="assets/logo.png" alt="Logo Purpose Exchange" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-title">PURPOSE EXCHANGE</span>
+          <span class="logo-subtitle">Les Haras de Rasignani</span>
+        </div>
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Menu principal">
+        <a href="index.html" class="nav-link" id="nav-home">Accueil</a>
+        <a href="refuge.html" class="nav-link" id="nav-refuge">Le Refuge</a>
+        <a href="activites-equestres.html" class="nav-link active" id="nav-equestre">Écurie & Pension</a>
+        <a href="soutenir.html" class="nav-link" id="nav-soutenir">Nous Soutenir</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        <a href="soutenir.html" class="nav-cta" id="nav-cta-donate">Faire un Don</a>
+      </nav>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" aria-label="Ouvrir le menu" id="mobile-hamburger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-overlay" id="mobile-nav-overlay"></div>
+  <nav class="mobile-menu" id="mobile-nav-drawer" aria-label="Menu mobile">
+    <a href="index.html" id="mob-home">Accueil</a>
+    <a href="refuge.html" id="mob-refuge">Le Refuge</a>
+    <a href="activites-equestres.html" class="active" id="mob-equestre">Écurie & Pension</a>
+    <a href="soutenir.html" id="mob-soutenir">Nous Soutenir</a>
+    <a href="contact.html" id="mob-contact">Contact</a>
+    <a href="soutenir.html" class="btn btn-gold" id="mob-cta-donate" style="margin-top: 1rem; width: 100%; color: var(--color-primary-dark)">Faire un Don</a>
+  </nav>
+
+  <main>
+    <!-- SUBPAGE HERO -->
+    <section class="refuge-hero" style="background-image: url('assets/hero.png');" aria-label="Bannière activités équestres">
+      <div class="container">
+        <div class="refuge-hero-content">
+          <span class="hero-subtitle">Tradition & Performance</span>
+          <h1>L'Écurie Professionnelle de Rasignani</h1>
+          <p class="hero-desc" style="max-width: 650px; margin-left: auto; margin-right: auto;">
+            Des infrastructures haut de gamme pour l'élevage de sport, la valorisation de pures races et une pension d'excellence en Haute-Corse.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELEVAGE & SPORT -->
+    <section class="section container">
+      <div class="grid grid-2" style="align-items: center; gap: 4rem;">
+        <div class="fade-in-up">
+          <span class="badge">Élevage de Prestige</span>
+          <h2>Valorisation Équine et Compétition</h2>
+          <p>
+            Les Haras de Rasignani se consacrent à **l’élevage de chevaux de sport et à la valorisation de pures races** (notamment Anglo-Arabes et chevaux d'endurance). Bénéficiant de la douceur du climat corse et de sols adaptés, nos poulains évoluent dans un cadre idéal pour forger des athlètes équilibrés, dotés d'un excellent mental et de réelles aptitudes sportives.
+          </p>
+          <p>
+            Nous organisons régulièrement des compétitions équestres régionales et des stages de perfectionnement clinique, contribuant activement au rayonnement des sports équestres en Haute-Corse et à la valorisation des élevages locaux.
+          </p>
+        </div>
+        
+        <div class="fade-in-up">
+          <!-- Sourced image of horses running in paddock/field -->
+          <div class="card" style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+            <img src="http://dev.haras-olympe.fr/wp-content/uploads/2020/09/118438559_10158661503559708_6521196948217273424_o-1024x341.jpg" alt="Chevaux de sport dans les prés de Rasignani" style="width: 100%; height: 350px; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENSION DES CHEVAUX -->
+    <section class="section section-dark" id="pension" aria-label="Pension équestre">
+      <div class="container">
+        <div class="text-center" style="margin-bottom: 3.5rem;">
+          <span class="badge" style="background-color: rgba(207,168,60,0.2); color: var(--color-accent-gold);">Pension Équestre</span>
+          <h2 class="text-center" style="color: var(--color-bg-white);">Nos Formules de Pension</h2>
+          <p style="max-width: 600px; margin: 0 auto; color: rgba(255,255,255,0.85);">
+            Offrez à votre cheval un cadre de vie sain et sécurisé. Nos pensions intègrent toutes une alimentation haut de gamme basée sur notre propre foin.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          
+          <!-- Formula 1 -->
+          <div class="card fade-in-up" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: var(--color-bg-white);">
+            <div class="card-content">
+              <span class="badge" style="background-color: rgba(255,255,255,0.1); color: var(--color-bg-white);">Plein Air</span>
+              <h3 style="color: var(--color-bg-white);">Pension Pré</h3>
+              <p class="price-tag" style="color: var(--color-accent-gold); margin-bottom: 1.5rem;">220 € <span style="font-size: 0.9rem; font-weight: normal; color: rgba(255,255,255,0.7);">/ mois</span></p>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem; min-height: 120px;">
+                Vie en troupeau dans de grands parcs en maquis et prairies irriguées. Surveillance quotidienne, accès à l'eau potable de source et foin à volonté produit sur le domaine en hiver.
+              </p>
+              <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 1.5rem 0;">
+              <a href="contact.html?formule=pre" class="btn btn-outline-gold" style="width: 100%;">Réserver une place</a>
+            </div>
+          </div>
+
+          <!-- Formula 2 -->
+          <div class="card fade-in-up" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: var(--color-bg-white); transform: scale(1.03); border-color: var(--color-accent-gold);">
+            <div class="card-content">
+              <span class="badge" style="background-color: var(--color-accent-gold); color: var(--color-primary-dark);">Recommandé</span>
+              <h3 style="color: var(--color-bg-white);">Pension Paddock / Box</h3>
+              <p class="price-tag" style="color: var(--color-accent-gold); margin-bottom: 1.5rem;">380 € <span style="font-size: 0.9rem; font-weight: normal; color: rgba(255,255,255,0.7);">/ mois</span></p>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem; min-height: 120px;">
+                Cheval logé en box spacieux sur paille dépoussiérée la nuit, et sorti individuellement en paddock d'herbe la journée. 3 repas par jour de granulés floconnés + foin de Crau / fourrage maison.
+              </p>
+              <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 1.5rem 0;">
+              <a href="contact.html?formule=paddock" class="btn btn-gold" style="width: 100%; color: var(--color-primary-dark)">Réserver une place</a>
+            </div>
+          </div>
+
+          <!-- Formula 3 -->
+          <div class="card fade-in-up" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: var(--color-bg-white);">
+            <div class="card-content">
+              <span class="badge" style="background-color: rgba(255,255,255,0.1); color: var(--color-bg-white);">Haut de Gamme</span>
+              <h3 style="color: var(--color-bg-white);">Pension Travail</h3>
+              <p class="price-tag" style="color: var(--color-accent-gold); margin-bottom: 1.5rem;">550 € <span style="font-size: 0.9rem; font-weight: normal; color: rgba(255,255,255,0.7);">/ mois</span></p>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem; min-height: 120px;">
+                Formule Box/Paddock incluant le travail régulier du cheval par un cavalier professionnel agréé (longue, monte, gymnastique) ou un coaching particulier personnalisé pour le propriétaire.
+              </p>
+              <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 1.5rem 0;">
+              <a href="contact.html?formule=travail" class="btn btn-outline-gold" style="width: 100%;">Réserver une place</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HEBERGEMENT CAVALIERS & FOURRAGE -->
+    <section class="section container" aria-label="Services agricoles et touristiques">
+      <div class="grid grid-2" style="align-items: center; gap: 4rem;">
+        
+        <div class="card fade-in-up" style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+          <!-- Sourced image of stables or agricultural fields -->
+          <img src="https://static.wixstatic.com/media/13e6a2_e9c7efe1b5b04edf846b6c71d2f444fa~mv2.jpg/v1/fill/w_487,h_435,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG-20221004-WA0002.jpg" alt="Installations intérieures d'écurie et boxes" style="width: 100%; height: 400px; object-fit: cover;">
+        </div>
+
+        <div class="fade-in-up">
+          <span class="badge">Autonomie & Accueil</span>
+          <h2>Hébergement & Production Agricole</h2>
+          
+          <h3 style="font-size: 1.25rem; margin-top: 1.5rem; color: var(--color-primary-light);">Hébergement de Cavaliers</h3>
+          <p>
+            Nous offrons des structures d'accueil et d'hébergement intégrées au domaine pour les cavaliers de passage, les stagiaires en formation équestre ou les compétiteurs lors des événements organisés sur place. Ce concept de gîte équestre permet une immersion totale auprès des chevaux et favorise l'échange éco-responsable.
+          </p>
+
+          <h3 style="font-size: 1.25rem; margin-top: 1.5rem; color: var(--color-primary-light);">Production de Fourrage Local</h3>
+          <p>
+            Afin de maîtriser l'empreinte carbone et la qualité nutritionnelle de l'alimentation, nous cultivons nos propres terres à Borgo. Notre production autonome de fourrage de fauche garantit des fibres saines, exemptes de pesticides de synthèse, pour les chevaux en élevage comme pour les pensionnaires du refuge.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VISIT US CTA -->
+    <section class="section section-dark text-center" aria-label="Visite guidée">
+      <div class="container" style="max-width: 700px;">
+        <h2 class="text-center" style="color: var(--color-bg-white);">Visitez Nos Installations</h2>
+        <p style="margin-bottom: 2.5rem; color: rgba(255,255,255,0.85); font-size: 1.1rem;">
+          Vous cherchez une pension de confiance en Haute-Corse ou souhaitez inscrire votre cheval dans un programme d'entraînement ? Nos équipes vous accueillent tous les jours sur rendez-vous.
+        </p>
+        <a href="contact.html" class="btn btn-gold" id="equestre-btn-visit" style="color: var(--color-primary-dark)">Prendre Rendez-vous</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- About -->
+      <div class="footer-col-about">
+        <h3 id="footer-about-title">PURPOSE EXCHANGE</h3>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">
+          Association Loi 1901 déclarée en Corse depuis 2012. Notre double vocation réunit l'excellence équestre et le refuge bienveillant pour animaux et oiseaux abandonnés ou blessés.
+        </p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/" class="social-icon" aria-label="Notre page Facebook" id="social-fb" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" class="social-icon" aria-label="Notre page Instagram" id="social-ig" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Links -->
+      <div class="footer-col-links">
+        <h3 id="footer-links-title">PLAN DU SITE</h3>
+        <ul class="footer-links" style="margin-top: 1rem;">
+          <li><a href="index.html" id="foot-link-home">Accueil</a></li>
+          <li><a href="refuge.html" id="foot-link-refuge">Le Refuge</a></li>
+          <li><a href="activites-equestres.html" id="foot-link-equestre">Écurie & Pension</a></li>
+          <li><a href="soutenir.html" id="foot-link-soutenir">Nous Soutenir</a></li>
+          <li><a href="contact.html" id="foot-link-contact">Contact & Accès</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col-contact">
+        <h3 id="footer-contact-title">NOUS CONTACTER</h3>
+        <ul class="footer-contact-info" style="margin-top: 1rem;">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Champ d'Aviation, Rasignani,<br>20290 Borgo, Corse, France</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>contact@purpose-exchange.org</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.149 15.149 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <span>+33 (0)4 95 30 12 34</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Purpose Exchange - Les Haras de Rasignani. Tous droits réservés.</p>
+      <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+        <a href="mentions-legales.html" id="foot-legal-mentions">Mentions Légales</a>
+        <span class="legal-meta">SIRET: 752 341 826 00010</span>
+        <span class="legal-meta">RNA: W2B2001993</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Interactions -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nous Soutenir - Purpose Exchange | Dons & Parrainage à Borgo</title>
+  <meta name="description" content="Soutenez Purpose Exchange (Les Haras de Rasignani) par un don ou un parrainage. Votre aide finance directement les soins de nos animaux sauvés à Borgo.">
+  
+  <meta property="og:title" content="Soutenir Purpose Exchange - Dons & Parrainage">
+  <meta property="og:description" content="Faites un don déductible des impôts à 66% pour soutenir notre refuge animalier et nos activités équestres en Corse.">
+  <meta property="og:type" content="website">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="nav-logo-link">
+        <img src="assets/logo.png" alt="Logo Purpose Exchange" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-title">PURPOSE EXCHANGE</span>
+          <span class="logo-subtitle">Les Haras de Rasignani</span>
+        </div>
+      </a>
+      <nav class="nav-menu" aria-label="Menu principal">
+        <a href="index.html" class="nav-link" id="nav-home">Accueil</a>
+        <a href="refuge.html" class="nav-link" id="nav-refuge">Le Refuge</a>
+        <a href="activites-equestres.html" class="nav-link" id="nav-equestre">Écurie & Pension</a>
+        <a href="soutenir.html" class="nav-link active" id="nav-soutenir">Nous Soutenir</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        <a href="soutenir.html" class="nav-cta" id="nav-cta-donate">Faire un Don</a>
+      </nav>
+      <button class="hamburger" aria-label="Ouvrir le menu" id="mobile-hamburger-btn">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-overlay" id="mobile-nav-overlay"></div>
+  <nav class="mobile-menu" id="mobile-nav-drawer" aria-label="Menu mobile">
+    <a href="index.html" id="mob-home">Accueil</a>
+    <a href="refuge.html" id="mob-refuge">Le Refuge</a>
+    <a href="activites-equestres.html" id="mob-equestre">Écurie & Pension</a>
+    <a href="soutenir.html" class="active" id="mob-soutenir">Nous Soutenir</a>
+    <a href="contact.html" id="mob-contact">Contact</a>
+    <a href="soutenir.html" class="btn btn-gold" id="mob-cta-donate" style="margin-top:1rem;width:100%;color:var(--color-primary-dark)">Faire un Don</a>
+  </nav>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="refuge-hero" style="background-image: url('assets/refuge.png');" aria-label="Bannière soutien">
+      <div class="container">
+        <div class="refuge-hero-content">
+          <span class="hero-subtitle">Agissez Maintenant</span>
+          <h1>Soutenez Notre Mission de Protection Animale</h1>
+          <p class="hero-desc" style="max-width:680px;margin:0 auto;">
+            Votre générosité transforme des vies. Chaque euro donné nourrit, soigne et abrite un animal en détresse à Rasignani, Borgo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAX DEDUCTION HERO BANNER -->
+    <section style="background: linear-gradient(135deg, var(--color-accent-gold), #e8c547); padding: 2rem 0;">
+      <div class="container text-center">
+        <p style="font-size:1.15rem;font-weight:700;color:var(--color-primary-dark);margin:0;">
+          🏦 Don déductible à <strong>66% de vos impôts</strong> — Association Loi 1901 reconnue d'intérêt général (RNA : W2B2001993)
+        </p>
+      </div>
+    </section>
+
+    <!-- DONATION CALCULATOR SECTION -->
+    <section class="section container" aria-label="Faire un don">
+      <div class="donation-layout">
+
+        <!-- Calculator -->
+        <div>
+          <span class="badge">Calculateur d'Impact</span>
+          <h2>Choisissez votre Montant</h2>
+          <p style="color:var(--color-text-muted);margin-bottom:2rem;">
+            Sélectionnez un montant prédéfini ou entrez le vôtre. Votre déduction fiscale de 66% est calculée en temps réel.
+          </p>
+
+          <div class="calculator-card">
+            <p style="font-weight:600;font-size:1rem;margin-bottom:0.75rem;">Montants suggérés :</p>
+            <div class="donation-grid">
+              <button class="donation-btn" data-amount="20" id="donate-btn-20">20€</button>
+              <button class="donation-btn active" data-amount="50" id="donate-btn-50">50€</button>
+              <button class="donation-btn" data-amount="100" id="donate-btn-100">100€</button>
+              <button class="donation-btn" data-amount="250" id="donate-btn-250">250€</button>
+            </div>
+
+            <div class="custom-donation-wrapper">
+              <p style="font-weight:600;font-size:0.95rem;margin-bottom:0.6rem;">Ou entrez un montant personnalisé :</p>
+              <div class="custom-donation-input">
+                <span>€</span>
+                <input type="number" id="custom-donation" placeholder="Votre montant" value="50" min="1" aria-label="Montant personnalisé en euros">
+              </div>
+            </div>
+
+            <div class="calc-impact-box">
+              <p class="impact-title" id="impact-title">Soins et Bains d'Oiseaux</p>
+              <p class="impact-desc" id="impact-desc">Un don de 50€ permet de financer les médicaments de base, le nettoyage des volières et les soins d'urgence pour trois oiseaux blessés accueillis au refuge.</p>
+            </div>
+
+            <div class="tax-deduction-info" id="tax-reduction">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              <span>Déduction Fiscale de 66% : Après déduction, votre don ne vous coûte réellement que <strong>17,00€</strong> (réduction d'impôt de 33,00€).</span>
+            </div>
+
+            <a href="#" class="btn btn-gold" id="donate-btn-submit" style="width:100%;margin-top:1.5rem;font-size:1.1rem;display:block;text-align:center;color:var(--color-primary-dark);">
+              Faire un Don de 50€ →
+            </a>
+            <p style="text-align:center;font-size:0.8rem;color:var(--color-text-muted);margin-top:0.8rem;">
+              Paiement sécurisé · Reçu fiscal envoyé automatiquement
+            </p>
+          </div>
+        </div>
+
+        <!-- Impact Details -->
+        <div style="display:flex;flex-direction:column;gap:1.5rem;">
+          <h3 style="font-size:1.5rem;margin-bottom:0.5rem;">Ce que votre don change :</h3>
+          
+          <div style="display:flex;gap:1rem;align-items:flex-start;padding:1.5rem;background:var(--color-bg-white);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);border-left:4px solid var(--color-accent-gold);">
+            <span style="font-size:2rem;">🌾</span>
+            <div>
+              <p style="font-weight:700;margin-bottom:0.3rem;">20€ = Une journée d'alimentation</p>
+              <p style="color:var(--color-text-muted);font-size:0.9rem;margin:0;">Foin local, granulés et eau fraîche pour un cheval ou âne du refuge pendant 24h.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:1rem;align-items:flex-start;padding:1.5rem;background:var(--color-bg-white);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);border-left:4px solid var(--color-accent-gold);">
+            <span style="font-size:2rem;">🐦</span>
+            <div>
+              <p style="font-weight:700;margin-bottom:0.3rem;">50€ = Soins pour 3 oiseaux blessés</p>
+              <p style="color:var(--color-text-muted);font-size:0.9rem;margin:0;">Médicaments, nettoyage des volières et alimentation spécialisée pour la semaine.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:1rem;align-items:flex-start;padding:1.5rem;background:var(--color-bg-white);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);border-left:4px solid var(--color-accent-gold);">
+            <span style="font-size:2rem;">🐴</span>
+            <div>
+              <p style="font-weight:700;margin-bottom:0.3rem;">100€ = Visite vétérinaire complète</p>
+              <p style="color:var(--color-text-muted);font-size:0.9rem;margin:0;">Bilan de santé, vaccination ou traitement dentaire pour un animal sauvé.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:1rem;align-items:flex-start;padding:1.5rem;background:var(--color-bg-white);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);border-left:4px solid var(--color-accent-gold);">
+            <span style="font-size:2rem;">🏡</span>
+            <div>
+              <p style="font-weight:700;margin-bottom:0.3rem;">250€ = 2 semaines de prise en charge</p>
+              <p style="color:var(--color-text-muted);font-size:0.9rem;margin:0;">Hébergement, soins quotidiens et alimentation complète pour un cheval en retraite.</p>
+            </div>
+          </div>
+
+          <!-- Trust badges -->
+          <div style="background:var(--color-bg-white);padding:1.5rem;border-radius:var(--radius-md);box-shadow:var(--shadow-sm);text-align:center;">
+            <p style="font-weight:700;color:var(--color-primary-dark);margin-bottom:1rem;">Notre transparence financière</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;">
+              <div>
+                <div style="font-size:1.5rem;font-weight:800;color:var(--color-primary);font-family:var(--font-heading);">95%</div>
+                <p style="font-size:0.75rem;color:var(--color-text-muted);margin:0;">Vers les soins</p>
+              </div>
+              <div>
+                <div style="font-size:1.5rem;font-weight:800;color:var(--color-primary);font-family:var(--font-heading);">3%</div>
+                <p style="font-size:0.75rem;color:var(--color-text-muted);margin:0;">Communication</p>
+              </div>
+              <div>
+                <div style="font-size:1.5rem;font-weight:800;color:var(--color-primary);font-family:var(--font-heading);">2%</div>
+                <p style="font-size:0.75rem;color:var(--color-text-muted);margin:0;">Administration</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARRAINAGE SECTION -->
+    <section class="section section-dark" id="parrainage" aria-label="Parrainage d'animaux">
+      <div class="container">
+        <div class="text-center" style="margin-bottom:3.5rem;">
+          <span class="badge" style="background-color:rgba(207,168,60,0.2);color:var(--color-accent-gold);">Engagement Durable</span>
+          <h2 class="text-center" style="color:var(--color-bg-white);">Parrainer un Animal du Refuge</h2>
+          <p style="max-width:600px;margin:0 auto;color:rgba(255,255,255,0.85);">
+            Le parrainage est le soutien le plus précieux que vous puissiez apporter. En devenant parrain ou marraine, vous entrez en relation directe avec votre animal et suivez son évolution.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card fade-in-up" style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);">
+            <div class="card-content">
+              <span style="font-size:2.5rem;display:block;margin-bottom:1rem;">🐴</span>
+              <h3 style="color:var(--color-bg-white);">Parrainage Cheval</h3>
+              <p style="color:var(--color-accent-gold);font-weight:700;font-size:1.25rem;margin-bottom:1rem;">À partir de 30€/mois</p>
+              <p style="color:rgba(255,255,255,0.8);font-size:0.9rem;">
+                Recevez des nouvelles mensuelles, des photos, et votre certificat de parrainage. Nous vous invitons également à rendre visite à votre filleul sur rendez-vous.
+              </p>
+              <a href="contact.html?parrainage=cheval" class="btn btn-outline-gold" style="width:100%;margin-top:1.5rem;" id="parrain-btn-cheval">Parrainer un Cheval</a>
+            </div>
+          </div>
+
+          <div class="card fade-in-up" style="background:rgba(255,255,255,0.04);border:1px solid var(--color-accent-gold);">
+            <div class="card-content">
+              <span style="font-size:2.5rem;display:block;margin-bottom:1rem;">🐦</span>
+              <h3 style="color:var(--color-bg-white);">Parrainage Oiseau</h3>
+              <p style="color:var(--color-accent-gold);font-weight:700;font-size:1.25rem;margin-bottom:1rem;">À partir de 10€/mois</p>
+              <p style="color:rgba(255,255,255,0.8);font-size:0.9rem;">
+                Parrainez un oiseau en soins jusqu'à son relâchement en liberté. Vous recevrez des nouvelles de son rétablissement et une photo de son envol si elle est capturable.
+              </p>
+              <a href="contact.html?parrainage=oiseau" class="btn btn-gold" style="width:100%;margin-top:1.5rem;color:var(--color-primary-dark);" id="parrain-btn-oiseau">Parrainer un Oiseau</a>
+            </div>
+          </div>
+
+          <div class="card fade-in-up" style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);">
+            <div class="card-content">
+              <span style="font-size:2.5rem;display:block;margin-bottom:1rem;">🌿</span>
+              <h3 style="color:var(--color-bg-white);">Parrainage Collectif</h3>
+              <p style="color:var(--color-accent-gold);font-weight:700;font-size:1.25rem;margin-bottom:1rem;">À partir de 100€/mois</p>
+              <p style="color:rgba(255,255,255,0.8);font-size:0.9rem;">
+                Idéal pour les entreprises souhaitant associer leur RSE à notre mission. Possibilité de sponsoring d'événements équestres et visibilité sur nos communications.
+              </p>
+              <a href="contact.html?parrainage=collectif" class="btn btn-outline-gold" style="width:100%;margin-top:1.5rem;" id="parrain-btn-collectif">Parrainage Entreprise</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEVOLAT SECTION -->
+    <section class="section container" id="benevolat" aria-label="Devenir bénévole">
+      <div class="grid grid-2" style="gap:4rem;align-items:center;">
+        <div class="fade-in-up">
+          <span class="badge">Engagement Bénévole</span>
+          <h2>Rejoignez Notre Équipe de Bénévoles</h2>
+          <p>
+            Vous aimez les animaux et souhaitez contribuer directement ? Nos bénévoles sont le cœur battant du refuge. Ils interviennent chaque semaine pour l'alimentation des animaux, l'entretien des espaces, la médiation lors de nos événements ou encore le travail administratif.
+          </p>
+          <p>
+            Aucune compétence équine n'est requise — seule votre bonne volonté et votre régularité font la différence. Nous formons et encadrons chaque nouveau bénévole avec bienveillance.
+          </p>
+          <a href="contact.html#benevolat" class="btn btn-primary" id="benevole-btn-contact" style="margin-top:1rem;">Candidater comme Bénévole</a>
+        </div>
+
+        <div class="fade-in-up" style="display:flex;flex-direction:column;gap:1rem;">
+          <div style="background:var(--color-bg-white);padding:1.5rem;border-radius:var(--radius-md);box-shadow:var(--shadow-sm);display:flex;gap:1rem;align-items:flex-start;">
+            <div style="background:var(--color-primary-dark);color:var(--color-accent-gold);padding:0.75rem;border-radius:var(--radius-sm);font-weight:800;font-size:1.1rem;flex-shrink:0;">1</div>
+            <div>
+              <p style="font-weight:700;margin-bottom:0.2rem;">Soins & Nourrissage Matinal</p>
+              <p style="color:var(--color-text-muted);font-size:0.9rem;margin:0;">Alimentation, vérification de l'état de santé et remplissage des abreuvoirs.</p>
+            </div>
+          </div>
+          <div style="background:var(--color-bg-white);padding:1.5rem;border-radius:var(--radius-md);box-shadow:var(--shadow-sm);display:flex;gap:1rem;align-items:flex-start;">
+            <div style="background:var(--color-primary-dark);color:var(--color-accent-gold);padding:0.75rem;border-radius:var(--radius-sm);font-weight:800;font-size:1.1rem;flex-shrink:0;">2</div>
+            <div>
+              <p style="font-weight:700;margin-bottom:0.2rem;">Entretien des Enclos & Volières</p>
+              <p style="color:var(--color-text-muted);font-size:0.9rem;margin:0;">Nettoyage quotidien des espaces de vie pour garantir l'hygiène et le bien-être.</p>
+            </div>
+          </div>
+          <div style="background:var(--color-bg-white);padding:1.5rem;border-radius:var(--radius-md);box-shadow:var(--shadow-sm);display:flex;gap:1rem;align-items:flex-start;">
+            <div style="background:var(--color-primary-dark);color:var(--color-accent-gold);padding:0.75rem;border-radius:var(--radius-sm);font-weight:800;font-size:1.1rem;flex-shrink:0;">3</div>
+            <div>
+              <p style="font-weight:700;margin-bottom:0.2rem;">Animations & Communication</p>
+              <p style="color:var(--color-text-muted);font-size:0.9rem;margin:0;">Organisation d'événements, suivi des réseaux sociaux et accueil des visiteurs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col-about">
+        <h3>PURPOSE EXCHANGE</h3>
+        <p style="margin-top:1rem;font-size:0.9rem;">Association Loi 1901 déclarée en Corse depuis 2012. Notre double vocation réunit l'excellence équestre et le refuge bienveillant pour animaux et oiseaux abandonnés ou blessés.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79z"/></svg></a>
+          <a href="https://www.instagram.com/" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col-links">
+        <h3>PLAN DU SITE</h3>
+        <ul class="footer-links" style="margin-top:1rem;">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="refuge.html">Le Refuge</a></li>
+          <li><a href="activites-equestres.html">Écurie & Pension</a></li>
+          <li><a href="soutenir.html">Nous Soutenir</a></li>
+          <li><a href="contact.html">Contact & Accès</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-contact">
+        <h3>NOUS CONTACTER</h3>
+        <ul class="footer-contact-info" style="margin-top:1rem;">
+          <li><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg><span>Champ d'Aviation, Rasignani,<br>20290 Borgo, Corse</span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><span>contact@purpose-exchange.org</span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.149 15.149 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span>+33 (0)4 95 30 12 34</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Purpose Exchange - Les Haras de Rasignani. Tous droits réservés.</p>
+      <div style="display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;">
+        <a href="mentions-legales.html">Mentions Légales</a>
+        <span class="legal-meta">SIRET: 752 341 826 00010</span>
+        <span class="legal-meta">RNA: W2B2001993</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
