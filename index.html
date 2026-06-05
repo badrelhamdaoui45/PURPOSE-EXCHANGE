@@ -9,7 +9,7 @@
   <!-- SEO & Open Graph -->
   <meta property="og:title" content="Purpose Exchange - Les Haras de Rasignani">
   <meta property="og:description" content="Alliance de la passion équestre et de la protection animale à Borgo, Corse. Élevage, pension, et refuge solidaire.">
-  <meta property="og:image" content="assets/hero.png">
+  <meta property="og:image" content="assets/hero.jpg">
   <meta property="og:type" content="website">
   
   <!-- CSS Stylesheet -->
@@ -60,7 +60,7 @@
 
   <!-- HERO SECTION -->
   <main>
-    <section class="hero" style="background-image: url('assets/hero.png');" aria-label="Bannière d'accueil">
+    <section class="hero" style="background-image: url('assets/hero.jpg');" aria-label="Bannière d'accueil">
       <div class="container">
         <div class="hero-content">
           <span class="hero-subtitle">Haute-Corse • Borgo</span>
@@ -122,7 +122,7 @@
           <a href="contact.html" class="btn btn-outline-dark" id="intro-btn-visit" style="margin-top: 1rem;">Nous Rendre Visite</a>
         </div>
         <div class="card fade-in-up" style="border-radius: var(--radius-lg); overflow: hidden;">
-          <img src="assets/refuge.png" alt="Chevaux et ânes dans le pâturage préservé de Borgo" style="width: 100%; height: 400px; object-fit: cover;">
+          <img src="assets/refuge.jpg" alt="Chevaux et ânes dans le pâturage préservé de Borgo" style="width: 100%; height: 400px; object-fit: cover;">
         </div>
       </div>
     </section>
@@ -140,7 +140,7 @@
           <!-- Pillar 1: Refuge -->
           <div class="card fade-in-up" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: var(--color-bg-white);">
             <div class="card-img-wrapper">
-              <img src="assets/refuge.png" alt="Refuge animalier">
+              <img src="assets/refuge.jpg" alt="Refuge animalier">
             </div>
             <div class="card-content">
               <h3 style="color: var(--color-bg-white);">Le Refuge</h3>
@@ -154,7 +154,7 @@
           <!-- Pillar 2: Ecurie -->
           <div class="card fade-in-up" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: var(--color-bg-white);">
             <div class="card-img-wrapper">
-              <img src="assets/hero.png" alt="Écurie de sport et pension">
+              <img src="assets/hero.jpg" alt="Écurie de sport et pension">
             </div>
             <div class="card-content">
               <h3 style="color: var(--color-bg-white);">Élevage & Sport</h3>
@@ -169,7 +169,7 @@
           <div class="card fade-in-up" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: var(--color-bg-white);">
             <div class="card-img-wrapper">
               <!-- Sourced image from reference site for boarding -->
-              <img src="https://static.wixstatic.com/media/13e6a2_abfa17c950cd41db8c8282c379fce35c~mv2.jpg/v1/fill/w_491,h_372,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_3319_edited.jpg" alt="Installations de pension équestre">
+              <img src="assets/pension_stable.jpg" alt="Installations de pension équestre">
             </div>
             <div class="card-content">
               <h3 style="color: var(--color-bg-white);">Pension & Terroirs</h3>
@@ -182,6 +182,94 @@
         </div>
       </div>
     </section>
+
+    <!-- PHOTO GALLERY SECTION -->
+    <section class="section container fade-in-up" aria-label="Galerie Photos du Domaine">
+      <div class="text-center" style="margin-bottom: 2.5rem;">
+        <span class="badge">Notre Domaine en Images</span>
+        <h2 class="text-center" id="gallery-heading">La Vie au Haras et au Refuge</h2>
+        <p style="max-width: 600px; margin: 0 auto; color: var(--color-text-muted); margin-bottom: 2rem;">
+          Découvrez en images le quotidien de notre écurie de sport, les animaux du refuge et la vie au cœur de notre ferme à Borgo.
+        </p>
+
+        <!-- Gallery Filter Tabs -->
+        <div class="gallery-filters" style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem;">
+          <button class="gallery-filter-btn active" data-filter="all" id="filter-btn-all">Tous</button>
+          <button class="gallery-filter-btn" data-filter="haras" id="filter-btn-haras">Écurie & Pension</button>
+          <button class="gallery-filter-btn" data-filter="refuge" id="filter-btn-refuge">Le Refuge</button>
+          <button class="gallery-filter-btn" data-filter="ferme" id="filter-btn-ferme">Vie à la Ferme</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem;">
+        <!-- Haras & Pension -->
+        <div class="gallery-item card" data-category="haras" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/hero.jpg" alt="Vue d'ensemble des Haras de Rasignani">
+          <div class="gallery-caption">Vue d'ensemble du Haras</div>
+        </div>
+        <div class="gallery-item card" data-category="haras" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/equestre_pasture.jpg" alt="Chevaux de sport galopant dans nos pâturages">
+          <div class="gallery-caption">Chevaux de sport en liberté</div>
+        </div>
+        <div class="gallery-item card" data-category="haras" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/gallery_training_1.jpg" alt="Séance d'entraînement d'un jeune cheval à l'obstacle">
+          <div class="gallery-caption">Entraînement à l'obstacle</div>
+        </div>
+        <div class="gallery-item card" data-category="haras" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/gallery_riding_1.jpg" alt="Cavalière professionnelle en dressage">
+          <div class="gallery-caption">Séance de dressage</div>
+        </div>
+        <div class="gallery-item card" data-category="haras" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/gallery_training_2.jpg" alt="Séance de longe et éducation équine">
+          <div class="gallery-caption">Travail à la longe</div>
+        </div>
+        <div class="gallery-item card" data-category="haras" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/equestre_stables.jpg" alt="Intérieur de l'écurie et boxes">
+          <div class="gallery-caption">Nos boxes intérieurs</div>
+        </div>
+        <div class="gallery-item card" data-category="haras" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/pension_stable.jpg" alt="Infrastructures de pension extérieures">
+          <div class="gallery-caption">Parcs et installations extérieurs</div>
+        </div>
+
+        <!-- Le Refuge -->
+        <div class="gallery-item card" data-category="refuge" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/refuge.jpg" alt="Pâturage naturel du sanctuaire">
+          <div class="gallery-caption">Prés herbeux du refuge</div>
+        </div>
+        <div class="gallery-item card" data-category="refuge" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/refuge_volunteer.jpg" alt="Bénévole prenant soin d'un poney">
+          <div class="gallery-caption">Soins quotidiens par nos bénévoles</div>
+        </div>
+        <div class="gallery-item card" data-category="refuge" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/refuge_rustica.jpg" alt="Rustica, notre jument de trait rescapée">
+          <div class="gallery-caption">Rustica, jument de trait sauvée</div>
+        </div>
+        <div class="gallery-item card" data-category="refuge" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/refuge_cesar.jpg" alt="César l'âne de Provence au refuge">
+          <div class="gallery-caption">César, âne mascotte du refuge</div>
+        </div>
+        <div class="gallery-item card" data-category="refuge" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/refuge_bella.jpg" alt="Bella, notre jument née au sanctuaire">
+          <div class="gallery-caption">Bella et son poulain</div>
+        </div>
+
+        <!-- Vie à la Ferme -->
+        <div class="gallery-item card" data-category="ferme" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/refuge_animals.jpg" alt="Animaux et oiseaux de la ferme">
+          <div class="gallery-caption">Nos oiseaux migrateurs en soins</div>
+        </div>
+        <div class="gallery-item card" data-category="ferme" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/gallery_pasture_1.jpg" alt="Grand troupeau dans le maquis corse">
+          <div class="gallery-caption">Pâture libre dans le maquis corse</div>
+        </div>
+        <div class="gallery-item card" data-category="ferme" style="border-radius: var(--radius-md); overflow: hidden; height: 260px;">
+          <img src="assets/gallery_farm_1.jpg" alt="Les chiens et la vie à la ferme">
+          <div class="gallery-caption">Compagnons de la ferme</div>
+        </div>
+      </div>
+    </section>
+
 
     <!-- DONATION CALL TO ACTION -->
     <section class="section container text-center fade-in-up" aria-label="Appel aux dons">

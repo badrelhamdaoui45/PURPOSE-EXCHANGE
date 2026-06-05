@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initDonationCalculator();
   initContactForm();
   initScrollAnimations();
+  initGalleryFilter();
 });
 
 /* --- Scroll Header Behavior --- */
@@ -217,5 +218,33 @@ function initScrollAnimations() {
 
   animatedElements.forEach(el => {
     observer.observe(el);
+  });
+}
+
+/* --- Gallery Category Filtering --- */
+function initGalleryFilter() {
+  const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+  const galleryItems = document.querySelectorAll('.gallery-item');
+
+  if (!filterButtons.length || !galleryItems.length) return;
+
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Toggle active class on buttons
+      filterButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filterValue = btn.getAttribute('data-filter');
+
+      // Filter gallery items
+      galleryItems.forEach(item => {
+        const itemCategory = item.getAttribute('data-category');
+        if (filterValue === 'all' || itemCategory === filterValue) {
+          item.classList.remove('hide');
+        } else {
+          item.classList.add('hide');
+        }
+      });
+    });
   });
 }

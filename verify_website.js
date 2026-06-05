@@ -15,7 +15,14 @@ const expectedLinks = [
   'index.html', 'refuge.html', 'activites-equestres.html',
   'soutenir.html', 'contact.html', 'mentions-legales.html',
   'style.css', 'script.js',
-  'assets/logo.png', 'assets/hero.png', 'assets/refuge.png'
+  'assets/logo.png', 'assets/hero.jpg', 'assets/refuge.jpg',
+  'assets/pension_stable.jpg', 'assets/refuge_volunteer.jpg',
+  'assets/refuge_rustica.jpg', 'assets/refuge_cesar.jpg',
+  'assets/refuge_bella.jpg', 'assets/refuge_animals.jpg',
+  'assets/equestre_stables.jpg', 'assets/equestre_pasture.jpg',
+  'assets/gallery_training_1.jpg', 'assets/gallery_training_2.jpg',
+  'assets/gallery_pasture_1.jpg', 'assets/gallery_farm_1.jpg',
+  'assets/gallery_riding_1.jpg'
 ];
 
 let errors = [];
@@ -25,7 +32,17 @@ console.log('\n=== PURPOSE EXCHANGE WEBSITE INTEGRITY CHECK ===\n');
 
 // 1. Check all main files exist
 console.log('📁 Checking file existence...');
-const allFiles = [...pages, 'style.css', 'script.js', 'assets/logo.png', 'assets/hero.png', 'assets/refuge.png'];
+const allFiles = [
+  ...pages, 'style.css', 'script.js',
+  'assets/logo.png', 'assets/hero.jpg', 'assets/refuge.jpg',
+  'assets/pension_stable.jpg', 'assets/refuge_volunteer.jpg',
+  'assets/refuge_rustica.jpg', 'assets/refuge_cesar.jpg',
+  'assets/refuge_bella.jpg', 'assets/refuge_animals.jpg',
+  'assets/equestre_stables.jpg', 'assets/equestre_pasture.jpg',
+  'assets/gallery_training_1.jpg', 'assets/gallery_training_2.jpg',
+  'assets/gallery_pasture_1.jpg', 'assets/gallery_farm_1.jpg',
+  'assets/gallery_riding_1.jpg'
+];
 allFiles.forEach(file => {
   const fullPath = path.join(baseDir, file);
   if (fs.existsSync(fullPath)) {
@@ -144,4 +161,4 @@ if (errors.length === 0 && warnings.length === 0) {
   }
 }
 console.log('\nTotal pages: ' + pages.length);
-console.log('Total assets: 3 (logo.png, hero.png, refuge.png)');
+console.log('Total assets: ' + (allFiles.length - pages.length));
